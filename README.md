@@ -155,6 +155,7 @@ root@innovator:~# _
 <p align="center">
   <a href="https://github.com/innovator-sh"><img src="https://img.shields.io/badge/GitHub-follow-00d9ff?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0f0d" alt="GitHub" /></a>
   <a href="https://www.instagram.com/innovator.sh/"><img src="https://img.shields.io/badge/Instagram-follow-ff3366?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0a0f0d" alt="Instagram" /></a>
+  <a href="https://discord.com/users/753845579670487128"><img src="https://img.shields.io/badge/Discord-connect-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a0f0d" alt="Discord" /></a>
   <a href="mailto:itzinnovator01@gmail.com"><img src="https://img.shields.io/badge/Email-open%20channel-00ff9c?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0f0d" alt="Email" /></a>
 </p>
 
