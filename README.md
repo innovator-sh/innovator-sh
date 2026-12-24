@@ -137,13 +137,13 @@ root@innovator:~# _
 
 ## 🐍 Contribution Visuals
 
-<p align="center">
+<!-- <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/innovator-sh/innovator-sh/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/innovator-sh/innovator-sh/output/github-contribution-grid-snake.svg" />
     <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/innovator-sh/innovator-sh/output/github-contribution-grid-snake.svg" />
   </picture>
-</p>
+</p> -->
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/innovator-sh/innovator-sh/output/profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" />
